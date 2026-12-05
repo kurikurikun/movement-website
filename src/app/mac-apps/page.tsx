@@ -29,6 +29,8 @@ type App = {
   github: string;
   req: string;
   reqJp: string;
+  /** Why it's safe to trust with footage (optional). */
+  trust?: { title: string; en: string; titleJp: string; jp: string };
 };
 
 const apps: App[] = [
@@ -74,6 +76,12 @@ const apps: App[] = [
     github: "https://github.com/kurikurikun/day-offload",
     req: "macOS 14+ · Apple Silicon & Intel",
     reqJp: "macOS 14以降・Apple Silicon/Intel対応",
+    trust: {
+      title: "Nothing proprietary",
+      en: "It copies with macOS's own built-in file functions and opens the card read-only. Every copy is checked with the same industry-standard checksums pro offload tools use — xxHash3-128 (as in ASC MHL) and MD5 from Apple's CryptoKit. It's open source, so anyone can read exactly what it does, and notarized by Apple.",
+      titleJp: "独自の仕組みは使っていません",
+      jp: "コピーはmacOS標準のファイル機能で行い、カードは読み取り専用で開きます。すべてのコピーを、プロ用の取り込みソフトと同じ業界標準のチェックサム（ASC MHLのxxHash3-128と、AppleのCryptoKitによるMD5）で照合。ソースコードは公開されていて誰でも中身を確認でき、Appleの公証も受けています。",
+    },
   },
   {
     id: "peripheral-speed",
@@ -198,6 +206,15 @@ export default function MacAppsPage() {
                     <img key={s.src} src={s.src} alt={s.alt} className="w-full rounded-lg shadow-xl" />
                   ))}
                 </div>
+                )}
+
+                {a.trust && (
+                  <div className="mt-6 rounded-lg bg-neutral-100 px-4 py-3">
+                    <p className="text-neutral-800 text-sm font-semibold">{a.trust.title}</p>
+                    <p className="text-neutral-600 text-sm leading-snug mt-1">{a.trust.en}</p>
+                    <p className="text-neutral-800 text-xs font-semibold font-jp mt-2">{a.trust.titleJp}</p>
+                    <p className="text-neutral-500 text-xs leading-snug font-jp mt-0.5">{a.trust.jp}</p>
+                  </div>
                 )}
 
                 <div className="mt-auto pt-8 flex flex-wrap sm:flex-nowrap items-center lg:flex-col lg:items-start xl:flex-row xl:items-center gap-x-5 gap-y-3">
