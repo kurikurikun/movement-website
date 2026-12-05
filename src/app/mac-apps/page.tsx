@@ -66,7 +66,7 @@ const apps: App[] = [
         alt: "A camera card goes in: Day Offload shows its shoot days and the exact backup folders, ready to offload",
       },
       {
-        src: "/images/compare-shoot-backup-with-stow-office-backup.png",
+        src: "/images/compare-shoot-copies-with-office-backup.png",
         alt: "Compare footage offloaded on the shoot with the office backup, listing any missing files",
       },
     ],
