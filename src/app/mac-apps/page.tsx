@@ -52,8 +52,12 @@ const apps: App[] = [
         jp: "全ドライブへ同時に書き込み、チェックサムで照合。カードは読み込むだけ。",
       },
       {
-        en: "Back at the office, checks the shoot copies against your Stow backup.",
-        jp: "事務所でStowのバックアップと照合し、足りないファイルを表示。",
+        en: "Makes a thumbnail of every clip and a contact sheet, so you can see what you've got at a glance.",
+        jp: "クリップごとのサムネイルとコンタクトシートを自動作成。何を撮ったか一目で確認。",
+      },
+      {
+        en: "Back at the office, Whole card backs up every card, then checks it against the shoot copies — no other tool needed.",
+        jp: "事務所では「カード全体」でバックアップし、撮影中のコピーと照合。他のソフトは不要。",
       },
     ],
     shots: [
@@ -63,7 +67,7 @@ const apps: App[] = [
       },
       {
         src: "/images/compare-shoot-backup-with-stow-office-backup.png",
-        alt: "Compare footage offloaded on the shoot with a Stow office backup, listing any missing files",
+        alt: "Compare footage offloaded on the shoot with the office backup, listing any missing files",
       },
     ],
     download: "https://github.com/kurikurikun/day-offload/releases/latest/download/DayOffload.zip",
