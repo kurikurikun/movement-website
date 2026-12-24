@@ -41,17 +41,17 @@ const caseStudies = [
   {
     title: "立教大学 異文化コミュニケーション学部紹介",
     description: "スクリプトなしのインタビュー中心で学部の魅力をリアルに表現。教員・学生の生の言葉を通じて共感を呼ぶ映像を制作。 Part 1 of 2",
-    embedUrl: "https://player.vimeo.com/video/897827137?h=3db32b9cff",
+    embedUrl: "https://video.move-ment.co/embed/51348d5f41",
   },
   {
     title: "早稲田大学 留学生向けサマープログラム紹介",
     description: "ドキュメンタリースタイルで二人の学生に密着。留学生視点のキャンパス体験を映像で可視化。",
-    embedUrl: "https://player.vimeo.com/video/854559146?h=f79ed1be1a",
+    embedUrl: "https://video.move-ment.co/embed/eac63a93cc",
   },
   {
     title: "関西大学 SNSキャンペーン用 30秒クリップ集",
     description: "短尺動画でインパクトを強め、SNS拡散性を意識した編集構成。",
-    embedUrl: "https://player.vimeo.com/video/518833004",
+    embedUrl: "https://video.move-ment.co/embed/5afb26559c",
   },
 ];
 

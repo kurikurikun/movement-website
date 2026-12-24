@@ -313,7 +313,7 @@ export default function VRPage() {
 
             <div className="aspect-video bg-neutral-900 mb-12">
               <iframe
-                src="https://player.vimeo.com/video/427933502"
+                src="https://video.move-ment.co/embed/9cbf0f8d0a"
                 className="w-full h-full"
                 allow="autoplay; fullscreen; picture-in-picture"
                 allowFullScreen
@@ -337,7 +337,7 @@ export default function VRPage() {
             </div>
 
             <div className="grid grid-cols-2 gap-4">
-              <a href="https://vimeo.com/509386729" target="_blank" rel="noopener noreferrer">
+              <a href="https://video.move-ment.co/v/f57eed89cb" target="_blank" rel="noopener noreferrer">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/images/imgee_point_cloud_data_japan.jpg"
@@ -345,7 +345,7 @@ export default function VRPage() {
                   className="w-full aspect-video object-cover hover:opacity-80 transition-opacity"
                 />
               </a>
-              <a href="https://vimeo.com/509386729" target="_blank" rel="noopener noreferrer">
+              <a href="https://video.move-ment.co/v/f57eed89cb" target="_blank" rel="noopener noreferrer">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/images/imgee_point_cloud_data_japan2.jpg"

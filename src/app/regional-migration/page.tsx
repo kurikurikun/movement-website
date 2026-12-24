@@ -166,7 +166,7 @@ export default function RegionalMigrationPage() {
             {/* Video embed */}
             <div className="aspect-video bg-neutral-900">
               <iframe
-                src="https://player.vimeo.com/video/403155260"
+                src="https://video.move-ment.co/embed/29577dd389"
                 className="w-full h-full"
                 allow="autoplay; fullscreen; picture-in-picture"
                 allowFullScreen
@@ -204,7 +204,7 @@ export default function RegionalMigrationPage() {
             {/* Video embed */}
             <div className="aspect-video bg-neutral-900">
               <iframe
-                src="https://player.vimeo.com/video/684067618?h=1f754109d7"
+                src="https://video.move-ment.co/embed/4414eb34aa"
                 className="w-full h-full"
                 allow="autoplay; fullscreen; picture-in-picture"
                 allowFullScreen

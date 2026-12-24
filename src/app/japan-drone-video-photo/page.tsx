@@ -82,7 +82,7 @@ export default function DronePage() {
 
             <div className="aspect-video bg-neutral-900 mb-12">
               <iframe
-                src="https://player.vimeo.com/video/508302023"
+                src="https://video.move-ment.co/embed/7bd5b780e5"
                 className="w-full h-full"
                 allow="autoplay; fullscreen; picture-in-picture"
                 allowFullScreen
@@ -121,7 +121,7 @@ export default function DronePage() {
                 <p className="text-sm text-neutral-500 mb-3 font-medium">Tokyo and Japan drone reel</p>
                 <div className="aspect-video bg-neutral-900">
                   <iframe
-                    src="https://player.vimeo.com/video/411378660"
+                    src="https://video.move-ment.co/embed/6cc01f86d2"
                     className="w-full h-full"
                     allow="autoplay; fullscreen; picture-in-picture"
                     allowFullScreen
@@ -133,7 +133,7 @@ export default function DronePage() {
                 <p className="text-sm text-neutral-500 mb-3 font-medium">Yamagata Prefecture — terraced rice fields, Haguro Pagoda, Mt Gassan, Yamadera</p>
                 <div className="aspect-video bg-neutral-900">
                   <iframe
-                    src="https://player.vimeo.com/video/605239748"
+                    src="https://video.move-ment.co/embed/9eb6420a46"
                     className="w-full h-full"
                     allow="autoplay; fullscreen; picture-in-picture"
                     allowFullScreen
@@ -145,7 +145,7 @@ export default function DronePage() {
                 <p className="text-sm text-neutral-500 mb-3 font-medium">Fujinomiya Route on Mt Fuji by drone</p>
                 <div className="aspect-video bg-neutral-900">
                   <iframe
-                    src="https://player.vimeo.com/video/893190904"
+                    src="https://video.move-ment.co/embed/c12473cab2"
                     className="w-full h-full"
                     allow="autoplay; fullscreen; picture-in-picture"
                     allowFullScreen
