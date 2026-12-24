@@ -82,7 +82,7 @@ export default function DronePage() {
 
             <div className="aspect-video bg-neutral-900 mb-12">
               <iframe
-                src="https://player.vimeo.com/video/508302023"
+                src="https://video.move-ment.co/embed/7bd5b780e5"
                 className="w-full h-full"
                 allow="autoplay; fullscreen; picture-in-picture"
                 allowFullScreen
@@ -121,7 +121,7 @@ export default function DronePage() {
                 <p className="text-sm text-neutral-500 mb-3 font-medium">Tokyo and Japan drone reel</p>
                 <div className="aspect-video bg-neutral-900">
                   <iframe
-                    src="https://player.vimeo.com/video/411378660"
+                    src="https://video.move-ment.co/embed/6cc01f86d2"
                     className="w-full h-full"
                     allow="autoplay; fullscreen; picture-in-picture"
                     allowFullScreen
@@ -133,7 +133,7 @@ export default function DronePage() {
                 <p className="text-sm text-neutral-500 mb-3 font-medium">Yamagata Prefecture — terraced rice fields, Haguro Pagoda, Mt Gassan, Yamadera</p>
                 <div className="aspect-video bg-neutral-900">
                   <iframe
-                    src="https://player.vimeo.com/video/605239748"
+                    src="https://video.move-ment.co/embed/9eb6420a46"
                     className="w-full h-full"
                     allow="autoplay; fullscreen; picture-in-picture"
                     allowFullScreen
@@ -145,7 +145,7 @@ export default function DronePage() {
                 <p className="text-sm text-neutral-500 mb-3 font-medium">Fujinomiya Route on Mt Fuji by drone</p>
                 <div className="aspect-video bg-neutral-900">
                   <iframe
-                    src="https://player.vimeo.com/video/893190904"
+                    src="https://video.move-ment.co/embed/c12473cab2"
                     className="w-full h-full"
                     allow="autoplay; fullscreen; picture-in-picture"
                     allowFullScreen
@@ -158,12 +158,12 @@ export default function DronePage() {
             <div className="border-2 border-accent-warm/20 p-8 text-center mt-8">
               <p className="text-neutral-500 mb-4">More Japan drone videos</p>
               <a
-                href="https://vimeo.com/showcase/10888329"
+                href="https://video.move-ment.co/s/32198c771990"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block px-8 py-3 bg-accent-warm text-white font-bold text-sm tracking-[0.15em] uppercase hover:bg-accent-warm-dark transition-colors glitch-hover"
               >
-                Vimeo Showcase →
+                Video Showcase →
               </a>
             </div>
           </FadeInSection>

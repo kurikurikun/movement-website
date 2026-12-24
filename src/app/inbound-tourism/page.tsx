@@ -27,19 +27,19 @@ const caseStudies = [
     title: "高知県グローバルコンテンツ動画 VISIT KOCHI 仁淀川編",
     titleJp: "高知・仁淀川",
     description: "高知県の仁淀川エリアではアクティビティが多く、自然も素晴らしいのでそのまま取り上げる映像にしてもある程度の効果は見込まれるはず。しかし、単に綺麗な風景を見せるより、そのエリアの皆さんがどんな思いで旅行者を迎えているか、どんな思いで暮らしているか。というように現地の皆さんの声を入れることでそのエリアの本当の魅力が伝わる。今回はNiyodo Adventuresのキャニオニングガイド Norihiroさんとゲストハウス縁の金原さんの話をベースにした構成で仕上げた。",
-    embedUrl: "https://player.vimeo.com/video/739353888?h=7d9d82c916",
+    embedUrl: "https://video.move-ment.co/embed/9f51aa8e58",
   },
   {
     title: "The people of Hachijyo Island, Tokyo City",
     titleJp: "八丈島・東京都",
     description: "A mushroom farmer, a traditional stone wall builder, a weaver, a guide to an abandoned island that is now a bird sanctuary, and more - we got to know a lot of the locals on Hachijyojima Island in this video we filmed for the City of Tokyo. Yes, Hachijijyojima is an hour's flight from Tokyo but is administratively part of Tokyo.",
-    embedUrl: "https://player.vimeo.com/video/907665718?h=321629db6e",
+    embedUrl: "https://video.move-ment.co/embed/4fc26ac1af",
   },
   {
     title: "The people and places of Shimanami Kaido, in the Seto Inland Sea",
     titleJp: "しまなみ海道・瀬戸内海",
     description: "Part 1 of a 3 part series on the people and places of the Shimanami Kaido, the string of islands and bridges from Onomichi to Imabari in the Seto Inland Sea of Japan.",
-    embedUrl: "https://player.vimeo.com/video/1031772636?h=06260efafa",
+    embedUrl: "https://video.move-ment.co/embed/c57f16d76d",
   },
 ];
 
@@ -210,13 +210,13 @@ export default function InboundTourismPage() {
         </div>
       </section>
 
-      {/* Vimeo Showcase Link */}
+      {/* Video Showcase Link */}
       <section className="py-20 px-4">
         <div className="max-w-4xl mx-auto">
           <FadeInSection>
             <div className="border-2 border-accent-warm/20 p-10 lg:p-16 text-center">
               <span className="font-mono text-xs tracking-[0.3em] text-accent-warm uppercase">
-                Vimeo Showcase
+                Video Showcase
               </span>
               <h3 className="text-2xl sm:text-3xl font-black text-neutral-900 mt-3 mb-4 font-jp">
                 インバウンド動画集はこちらへ
@@ -225,12 +225,12 @@ export default function InboundTourismPage() {
                 これまでに制作したインバウンド観光映像の一部をまとめてご覧いただけます
               </p>
               <a
-                href="https://vimeo.com/showcase/9143865"
+                href="https://video.move-ment.co/s/5065f56b203a"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block px-10 py-4 bg-accent-warm text-white font-bold text-sm tracking-[0.15em] uppercase hover:bg-accent-warm-dark transition-colors glitch-hover"
               >
-                Vimeo Showcase →
+                Video Showcase →
               </a>
             </div>
           </FadeInSection>
