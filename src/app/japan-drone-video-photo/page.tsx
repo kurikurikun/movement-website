@@ -158,12 +158,12 @@ export default function DronePage() {
             <div className="border-2 border-accent-warm/20 p-8 text-center mt-8">
               <p className="text-neutral-500 mb-4">More Japan drone videos</p>
               <a
-                href="https://vimeo.com/showcase/10888329"
+                href="https://video.move-ment.co/s/32198c771990"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block px-8 py-3 bg-accent-warm text-white font-bold text-sm tracking-[0.15em] uppercase hover:bg-accent-warm-dark transition-colors glitch-hover"
               >
-                Vimeo Showcase →
+                Video Showcase →
               </a>
             </div>
           </FadeInSection>

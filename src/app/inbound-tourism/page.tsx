@@ -210,13 +210,13 @@ export default function InboundTourismPage() {
         </div>
       </section>
 
-      {/* Vimeo Showcase Link */}
+      {/* Video Showcase Link */}
       <section className="py-20 px-4">
         <div className="max-w-4xl mx-auto">
           <FadeInSection>
             <div className="border-2 border-accent-warm/20 p-10 lg:p-16 text-center">
               <span className="font-mono text-xs tracking-[0.3em] text-accent-warm uppercase">
-                Vimeo Showcase
+                Video Showcase
               </span>
               <h3 className="text-2xl sm:text-3xl font-black text-neutral-900 mt-3 mb-4 font-jp">
                 インバウンド動画集はこちらへ
@@ -225,12 +225,12 @@ export default function InboundTourismPage() {
                 これまでに制作したインバウンド観光映像の一部をまとめてご覧いただけます
               </p>
               <a
-                href="https://vimeo.com/showcase/9143865"
+                href="https://video.move-ment.co/s/5065f56b203a"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block px-10 py-4 bg-accent-warm text-white font-bold text-sm tracking-[0.15em] uppercase hover:bg-accent-warm-dark transition-colors glitch-hover"
               >
-                Vimeo Showcase →
+                Video Showcase →
               </a>
             </div>
           </FadeInSection>
