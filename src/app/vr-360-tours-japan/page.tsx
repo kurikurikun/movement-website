@@ -89,15 +89,15 @@ export default function VRPage() {
                 Our most recent 360 tour is this one of the climb up Mt Fuji on the Fujinomiya Route, including cultural and historical locations at the base of Mt Fuji.
               </p>
               <p className="text-neutral-500 font-jp leading-relaxed">
-                国連や地方自治体向けに、様々な360度VR動画実績はあります。最新の360度ツアーでは、富士山の富士宮ルートを登りながら、山麓の文化的および歴史的な場所を紹介しています。<a href="https://vimeo.com/898013465" target="_blank" rel="noopener noreferrer" className="underline font-bold hover:text-accent-warm transition-colors">日本語ナレーション版</a>はこちら。
+                国連や地方自治体向けに、様々な360度VR動画実績はあります。最新の360度ツアーでは、富士山の富士宮ルートを登りながら、山麓の文化的および歴史的な場所を紹介しています。<a href="https://www.youtube.com/watch?v=l2VB3Wb8OyA" target="_blank" rel="noopener noreferrer" className="underline font-bold hover:text-accent-warm transition-colors">日本語ナレーション版</a>はこちら。
               </p>
             </div>
 
             <div className="aspect-video bg-neutral-900 mb-4">
               <iframe
-                src="https://player.vimeo.com/video/925655971"
+                src="https://www.youtube.com/embed/8xsRT4vne20"
                 className="w-full h-full"
-                allow="autoplay; fullscreen; picture-in-picture"
+                allow="accelerometer; autoplay; encrypted-media; fullscreen; gyroscope; picture-in-picture; xr-spatial-tracking"
                 allowFullScreen
                 title="360 VR tour of the climb up Mt Fuji"
               />
