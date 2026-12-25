@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import FadeInSection from "@/components/FadeInSection";
+import PortalVideo from "@/components/PortalVideo";
 import PeopleScroller from "@/components/PeopleScroller";
 import Link from "next/link";
 
@@ -182,11 +183,8 @@ export default function InboundTourismPage() {
                     {study.description}
                   </p>
                   <div className="aspect-video bg-neutral-900">
-                    <iframe
+                    <PortalVideo
                       src={study.embedUrl}
-                      className="w-full h-full"
-                      allow="autoplay; fullscreen; picture-in-picture"
-                      allowFullScreen
                       title={study.title}
                     />
                   </div>

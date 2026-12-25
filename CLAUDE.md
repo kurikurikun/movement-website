@@ -27,3 +27,8 @@ npm run build    # Production build
 - **`git push` to `origin` (kurikurikun/movement-website) is the ONLY deploy path** — Vercel auto-builds production from every push to main (integration confirmed working 2026-07-05).
 - Never use `vercel` CLI (uninstalled machine-wide 2026-07-05) — dirty-tree CLI deploys caused live sites to silently diverge from git.
 - All assets referenced by pages must be committed to git.
+
+## Videos
+
+- Our videos live on the video portal: `https://video.move-ment.co/embed/<slug>`. Embed them with `PortalVideo`, which shows
+  `public/images/video-posters/<slug>.jpg` and loads the player on click. Add a still with every new portal video.

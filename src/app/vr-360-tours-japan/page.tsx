@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import FadeInSection from "@/components/FadeInSection";
+import PortalVideo from "@/components/PortalVideo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -312,11 +313,8 @@ export default function VRPage() {
             </h2>
 
             <div className="aspect-video bg-neutral-900 mb-12">
-              <iframe
+              <PortalVideo
                 src="https://video.move-ment.co/embed/9cbf0f8d0a"
-                className="w-full h-full"
-                allow="autoplay; fullscreen; picture-in-picture"
-                allowFullScreen
                 title="Photogrammetry point cloud visualization"
               />
             </div>

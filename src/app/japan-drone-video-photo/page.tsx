@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import FadeInSection from "@/components/FadeInSection";
+import PortalVideo from "@/components/PortalVideo";
 import Lightbox from "@/components/Lightbox";
 import Link from "next/link";
 
@@ -81,11 +82,8 @@ export default function DronePage() {
             </div>
 
             <div className="aspect-video bg-neutral-900 mb-12">
-              <iframe
+              <PortalVideo
                 src="https://video.move-ment.co/embed/7bd5b780e5"
-                className="w-full h-full"
-                allow="autoplay; fullscreen; picture-in-picture"
-                allowFullScreen
                 title="Japan drone reel"
               />
             </div>
@@ -120,11 +118,8 @@ export default function DronePage() {
               <div>
                 <p className="text-sm text-neutral-500 mb-3 font-medium">Tokyo and Japan drone reel</p>
                 <div className="aspect-video bg-neutral-900">
-                  <iframe
+                  <PortalVideo
                     src="https://video.move-ment.co/embed/6cc01f86d2"
-                    className="w-full h-full"
-                    allow="autoplay; fullscreen; picture-in-picture"
-                    allowFullScreen
                     title="Tokyo and Japan drone reel"
                   />
                 </div>
@@ -132,11 +127,8 @@ export default function DronePage() {
               <div>
                 <p className="text-sm text-neutral-500 mb-3 font-medium">Yamagata Prefecture — terraced rice fields, Haguro Pagoda, Mt Gassan, Yamadera</p>
                 <div className="aspect-video bg-neutral-900">
-                  <iframe
+                  <PortalVideo
                     src="https://video.move-ment.co/embed/9eb6420a46"
-                    className="w-full h-full"
-                    allow="autoplay; fullscreen; picture-in-picture"
-                    allowFullScreen
                     title="Yamagata drone footage"
                   />
                 </div>
@@ -144,11 +136,8 @@ export default function DronePage() {
               <div>
                 <p className="text-sm text-neutral-500 mb-3 font-medium">Fujinomiya Route on Mt Fuji by drone</p>
                 <div className="aspect-video bg-neutral-900">
-                  <iframe
+                  <PortalVideo
                     src="https://video.move-ment.co/embed/c12473cab2"
-                    className="w-full h-full"
-                    allow="autoplay; fullscreen; picture-in-picture"
-                    allowFullScreen
                     title="Fujinomiya Route on Mt Fuji by drone"
                   />
                 </div>

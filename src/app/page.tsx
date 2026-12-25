@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import HeroSlideshow from "@/components/HeroSlideshow";
 import FadeInSection from "@/components/FadeInSection";
+import PortalVideo from "@/components/PortalVideo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -169,11 +170,8 @@ export default function Home() {
 
                 {/* Video embed */}
                 <div className="aspect-video bg-neutral-900">
-                  <iframe
+                  <PortalVideo
                     src={item.embedUrl}
-                    className="w-full h-full"
-                    allow="autoplay; fullscreen; picture-in-picture"
-                    allowFullScreen
                     title={item.title}
                   />
                 </div>

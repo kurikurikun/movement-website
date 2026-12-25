@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import FadeInSection from "@/components/FadeInSection";
+import PortalVideo from "@/components/PortalVideo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -149,11 +150,8 @@ export default function UniversityPromoPage() {
                     {study.description}
                   </p>
                   <div className="aspect-video bg-neutral-900">
-                    <iframe
+                    <PortalVideo
                       src={study.embedUrl}
-                      className="w-full h-full"
-                      allow="autoplay; fullscreen; picture-in-picture"
-                      allowFullScreen
                       title={study.title}
                     />
                   </div>

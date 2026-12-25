@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import FadeInSection from "@/components/FadeInSection";
+import PortalVideo from "@/components/PortalVideo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -165,11 +166,8 @@ export default function RegionalMigrationPage() {
 
             {/* Video embed */}
             <div className="aspect-video bg-neutral-900">
-              <iframe
+              <PortalVideo
                 src="https://video.move-ment.co/embed/29577dd389"
-                className="w-full h-full"
-                allow="autoplay; fullscreen; picture-in-picture"
-                allowFullScreen
                 title="Fujinomiya Relocation Promotion"
               />
             </div>
@@ -203,11 +201,8 @@ export default function RegionalMigrationPage() {
 
             {/* Video embed */}
             <div className="aspect-video bg-neutral-900">
-              <iframe
+              <PortalVideo
                 src="https://video.move-ment.co/embed/4414eb34aa"
-                className="w-full h-full"
-                allow="autoplay; fullscreen; picture-in-picture"
-                allowFullScreen
                 title="広島市のピースツーリズム短編映画「聞かせて」"
               />
             </div>
