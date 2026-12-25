@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import FadeInSection from "@/components/FadeInSection";
 import PortalVideo from "@/components/PortalVideo";
-import Video360 from "@/components/Video360";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -96,11 +95,37 @@ export default function VRPage() {
             </div>
 
             <div className="aspect-video bg-neutral-900 mb-4">
-              <Video360
-                slug="2ab3799606"
-                youtubeId="8xsRT4vne20"
-                title="360 VR tour of the climb up Mt Fuji"
-              />
+              {/* A still that links to YouTube: its embed can't be panned here, and the portal's copy (1080p) is too soft for 360. */}
+              <a
+                href="https://www.youtube.com/watch?v=8xsRT4vne20"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Watch the 360 VR tour of the climb up Mt Fuji on YouTube"
+                className="group relative block w-full h-full overflow-hidden"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/video-posters/2ab3799606.jpg"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
+                <span
+                  aria-hidden="true"
+                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-accent-warm/90 group-hover:bg-accent-warm transition-colors"
+                >
+                  <svg width="22" height="22" viewBox="0 0 10 10">
+                    <polygon points="2.5,1 9,5 2.5,9" fill="#fff" />
+                  </svg>
+                </span>
+                <span
+                  aria-hidden="true"
+                  className="absolute bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap bg-black/60 text-white px-3 py-1 text-xs sm:text-sm"
+                >
+                  Watch in 360° on YouTube ↗
+                </span>
+              </a>
             </div>
             <p className="text-sm text-neutral-500 mb-12">360 VR tour of the climb up Mt Fuji</p>
 
