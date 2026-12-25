@@ -6,21 +6,75 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
-type Props = {
+export type Version360 = {
   slug: string;
   youtubeId: string;
-  title: string;
+  label: string; // its narration language, shown on the button that switches to it
 };
 
-export default function Video360({ slug, youtubeId, title }: Props) {
-  const [playing, setPlaying] = useState(false);
+const PLAY_EVENT = "play-video-360";
 
-  if (playing) return <Viewer slug={slug} youtubeId={youtubeId} title={title} />;
+// Text link that plays one version in the Video360 on the same page. Opening it in a new tab, or
+// without JavaScript, goes to YouTube.
+export function Video360Link({ version, className, children }: { version: Version360; className?: string; children: React.ReactNode }) {
+  return (
+    <a
+      href={`https://www.youtube.com/watch?v=${version.youtubeId}`}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={className}
+      onClick={(e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        window.dispatchEvent(new CustomEvent(PLAY_EVENT, { detail: version.slug }));
+      }}
+    >
+      {children}
+    </a>
+  );
+}
 
+// The first version is the one the still and its play button start.
+export default function Video360({ versions, title }: { versions: Version360[]; title: string }) {
+  const [playing, setPlaying] = useState<string | null>(null);
+  const box = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const onPlay = (e: Event) => {
+      const slug = (e as CustomEvent<string>).detail;
+      if (!versions.some((v) => v.slug === slug)) return;
+      setPlaying(slug);
+      box.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+    };
+    window.addEventListener(PLAY_EVENT, onPlay);
+    return () => window.removeEventListener(PLAY_EVENT, onPlay);
+  }, [versions]);
+
+  const current = versions.find((v) => v.slug === playing);
+  return (
+    // Full screen is on this box, so it stays on when the version changes.
+    <div ref={box} className="w-full h-full">
+      {current ? (
+        <Viewer
+          key={current.slug}
+          {...current}
+          title={title}
+          box={box}
+          others={versions.filter((v) => v !== current)}
+          onSwitch={setPlaying}
+        />
+      ) : (
+        <Poster slug={versions[0].slug} title={title} onPlay={() => setPlaying(versions[0].slug)} />
+      )}
+    </div>
+  );
+}
+
+function Poster({ slug, title, onPlay }: { slug: string; title: string; onPlay: () => void }) {
   return (
     <button
       type="button"
-      onClick={() => setPlaying(true)}
+      onClick={onPlay}
       className="group relative block w-full h-full overflow-hidden"
       aria-label={`Play video: ${title}`}
     >
@@ -121,8 +175,14 @@ function setupGl(canvas: HTMLCanvasElement) {
 
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
-function Viewer({ slug, youtubeId, title }: Props) {
-  const box = useRef<HTMLDivElement>(null);
+type ViewerProps = Version360 & {
+  title: string;
+  box: React.RefObject<HTMLDivElement | null>;
+  others: Version360[];
+  onSwitch: (slug: string) => void;
+};
+
+function Viewer({ slug, youtubeId, title, box, others, onSwitch }: ViewerProps) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const video = useRef<HTMLVideoElement>(null);
   const view = useRef({ yaw: 0, pitch: 0 });
@@ -156,6 +216,8 @@ function Viewer({ slug, youtubeId, title }: Props) {
 
   useEffect(() => {
     setCanFullscreen(!!document.fullscreenEnabled);
+    // The button that was pressed is gone, so keep the keyboard on the video.
+    canvas.current?.focus({ preventScroll: true });
     load(0);
   }, [load]);
 
@@ -205,7 +267,7 @@ function Viewer({ slug, youtubeId, title }: Props) {
   }
 
   return (
-    <div ref={box} className="relative w-full h-full overflow-hidden bg-neutral-900 text-white select-none">
+    <div className="relative w-full h-full overflow-hidden bg-neutral-900 text-white select-none">
       {/* Kept in the page at 1px: Safari stops updating a video that isn't displayed. */}
       <video
         ref={video}
@@ -297,6 +359,16 @@ function Viewer({ slug, youtubeId, title }: Props) {
             <path d="M15 8a5 5 0 010 8M17.5 5a9 9 0 010 14" fill="none" stroke="currentColor" strokeWidth="2" />
           )}
         </Control>
+        {others.map((v) => (
+          <button
+            key={v.slug}
+            type="button"
+            onClick={() => onSwitch(v.slug)}
+            className="h-10 px-1 sm:px-2 shrink-0 whitespace-nowrap underline"
+          >
+            {v.label}
+          </button>
+        ))}
         {canFullscreen && (
           <Control
             label="Full screen"

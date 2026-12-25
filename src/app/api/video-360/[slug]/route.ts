@@ -6,7 +6,7 @@ import { NextResponse } from "next/server";
 
 export const dynamic = "force-dynamic";
 
-const SLUGS = new Set(["2ab3799606"]);
+const SLUGS = new Set(["2ab3799606", "21a0d68fa1"]);
 
 export async function GET(_req: Request, { params }: { params: { slug: string } }) {
   if (!SLUGS.has(params.slug)) return NextResponse.json({ error: "not found" }, { status: 404 });
