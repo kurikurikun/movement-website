@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import FadeInSection from "@/components/FadeInSection";
 import PortalVideo from "@/components/PortalVideo";
-import Video360, { Video360Link, type Version360 } from "@/components/Video360";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -16,10 +15,6 @@ export const metadata: Metadata = {
     images: [{ url: "/images/360_virtual_tour_japan.jpg", width: 1200, height: 630, alt: "360 VR virtual tour Japan" }],
   },
 };
-
-const FUJI_EN: Version360 = { slug: "2ab3799606", youtubeId: "8xsRT4vne20", label: "English" };
-const FUJI_JA: Version360 = { slug: "21a0d68fa1", youtubeId: "l2VB3Wb8OyA", label: "日本語" };
-const FUJI_VERSIONS = [FUJI_EN, FUJI_JA];
 
 export default function VRPage() {
   return (
@@ -95,12 +90,42 @@ export default function VRPage() {
                 Our most recent 360 tour is this one of the climb up Mt Fuji on the Fujinomiya Route, including cultural and historical locations at the base of Mt Fuji.
               </p>
               <p className="text-neutral-500 font-jp leading-relaxed">
-                国連や地方自治体向けに、様々な360度VR動画実績はあります。最新の360度ツアーでは、富士山の富士宮ルートを登りながら、山麓の文化的および歴史的な場所を紹介しています。<Video360Link version={FUJI_JA} className="underline font-bold hover:text-accent-warm transition-colors">日本語ナレーション版</Video360Link>はこちら。
+                国連や地方自治体向けに、様々な360度VR動画実績はあります。最新の360度ツアーでは、富士山の富士宮ルートを登りながら、山麓の文化的および歴史的な場所を紹介しています。<a href="https://www.youtube.com/watch?v=l2VB3Wb8OyA" target="_blank" rel="noopener noreferrer" className="underline font-bold hover:text-accent-warm transition-colors">日本語ナレーション版</a>はこちら。
               </p>
             </div>
 
             <div className="aspect-video bg-neutral-900 mb-4">
-              <Video360 versions={FUJI_VERSIONS} title="360 VR tour of the climb up Mt Fuji" />
+              {/* A still that links to YouTube: its embed can't be panned here, and the portal's copy (1080p) is too soft for 360. */}
+              <a
+                href="https://www.youtube.com/watch?v=8xsRT4vne20"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Watch the 360 VR tour of the climb up Mt Fuji on YouTube"
+                className="group relative block w-full h-full overflow-hidden"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/video-posters/2ab3799606.jpg"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
+                <span
+                  aria-hidden="true"
+                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-accent-warm/90 group-hover:bg-accent-warm transition-colors"
+                >
+                  <svg width="22" height="22" viewBox="0 0 10 10">
+                    <polygon points="2.5,1 9,5 2.5,9" fill="#fff" />
+                  </svg>
+                </span>
+                <span
+                  aria-hidden="true"
+                  className="absolute bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap bg-black/60 text-white px-3 py-1 text-xs sm:text-sm"
+                >
+                  Watch in 360° on YouTube ↗
+                </span>
+              </a>
             </div>
             <p className="text-sm text-neutral-500 mb-12">360 VR tour of the climb up Mt Fuji</p>
 
