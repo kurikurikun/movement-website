@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import FadeInSection from "@/components/FadeInSection";
 import PortalVideo from "@/components/PortalVideo";
+import Video360 from "@/components/Video360";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -95,11 +96,9 @@ export default function VRPage() {
             </div>
 
             <div className="aspect-video bg-neutral-900 mb-4">
-              <iframe
-                src="https://www.youtube.com/embed/8xsRT4vne20"
-                className="w-full h-full"
-                allow="accelerometer; autoplay; encrypted-media; fullscreen; gyroscope; picture-in-picture; xr-spatial-tracking"
-                allowFullScreen
+              <Video360
+                slug="2ab3799606"
+                youtubeId="8xsRT4vne20"
                 title="360 VR tour of the climb up Mt Fuji"
               />
             </div>
